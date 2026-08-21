@@ -1,0 +1,24 @@
+# OWASP ZAP — Custom Rules Configuration
+
+# Format: <rule_id>\t<action>\t<description>
+
+# Actions:
+#   IGNORE  — Suppress the alert entirely (known false positive)
+#   WARN    — Report as warning (non-blocking)
+#   FAIL    — Fail the pipeline if this alert fires
+#
+# Reference: https://www.zaproxy.org/docs/docker/baseline-scan/#rules-file
+
+# Rule ID  Action  Description
+10021	WARN	X-Content-Type-Options Header Missing
+10036	WARN	Server Leaks Version Information via Server HTTP Response Header
+10038	WARN	Content Security Policy (CSP) Header Not Set
+10063	WARN	Permissions-Policy Header Not Set
+10098	WARN	Cross-Domain Misconfiguration
+10202	WARN	Absence of Anti-CSRF Tokens (JWT APIs are stateless — no CSRF needed)
+40025	WARN	Proxy Disclosure
+90033	WARN	Loosely Scoped Cookie
+10096	WARN	Timestamp Disclosure — Unix
+10055	WARN	CSP: Wildcard Directive
+10049	WARN	Storable and Cacheable Content
+10015	WARN	Re-examine Cache-control Directives
